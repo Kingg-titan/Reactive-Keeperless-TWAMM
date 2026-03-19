@@ -1,0 +1,13 @@
+[
+  {
+    "type": "event",
+    "name": "TWAMMHeartbeat",
+    "anonymous": false,
+    "inputs": [
+      {"name": "poolId", "type": "bytes32", "indexed": true},
+      {"name": "trigger", "type": "address", "indexed": true},
+      {"name": "timestamp", "type": "uint256", "indexed": false},
+      {"name": "blockNumber", "type": "uint256", "indexed": false}
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "type": "event",
+    "name": "ExecutionRequested",
+    "anonymous": false,
+    "inputs": [
+      {"name": "orderId", "type": "bytes32", "indexed": true},
+      {"name": "poolId", "type": "bytes32", "indexed": true},
+      {"name": "expectedNonce", "type": "uint64", "indexed": true},
+      {"name": "timestamp", "type": "uint256", "indexed": false},
+      {"name": "triggerTopic", "type": "uint256", "indexed": false}
+    ]
+  }
+]

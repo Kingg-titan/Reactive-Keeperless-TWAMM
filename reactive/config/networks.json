@@ -1,0 +1,18 @@
+{
+  "reactive": {
+    "mainnet": {
+      "chainId": 1597,
+      "rpc": "https://mainnet-rpc.rnk.dev/",
+      "systemContract": "0x0000000000000000000000000000000000fffFfF"
+    },
+    "lasna": {
+      "chainId": 5318007,
+      "rpc": "https://lasna-rpc.rnk.dev/",
+      "systemContract": "0x0000000000000000000000000000000000fffFfF"
+    }
+  },
+  "destinationCallbackProxy": {
+    "sepolia": "0xc9f36411C9897e7F959D99ffca2a0Ba7ee0D7bDA",
+    "baseSepolia": "0xa6eA49Ed671B8a4dfCDd34E36b7a75Ac79B8A5a6"
+  }
+}

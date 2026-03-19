@@ -1,0 +1,18 @@
+[
+  {
+    "type": "function",
+    "name": "executeSlice",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {"name": "reactVmId", "type": "address"},
+      {"name": "orderId", "type": "bytes32"},
+      {"name": "expectedNonce", "type": "uint64"},
+      {"name": "maxAmountIn", "type": "uint256"}
+    ],
+    "outputs": [
+      {"name": "amountIn", "type": "uint256"},
+      {"name": "nextNonce", "type": "uint64"},
+      {"name": "completed", "type": "bool"}
+    ]
+  }
+]

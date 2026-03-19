@@ -1,0 +1,17 @@
+# Foundry compiler artifacts
+cache/
+out/
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+contracts/lib/
+
+# Dotenv files
+.env
+.env.local
+
+# Node artifacts
+node_modules/
+**/node_modules/
+frontend/dist/
+context/

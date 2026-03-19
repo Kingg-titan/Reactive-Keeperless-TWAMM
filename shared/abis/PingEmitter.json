@@ -1,0 +1,20 @@
+[
+  {
+    "type": "function",
+    "name": "ping",
+    "stateMutability": "nonpayable",
+    "inputs": [{"name": "poolId", "type": "bytes32"}],
+    "outputs": []
+  },
+  {
+    "type": "event",
+    "name": "Ping",
+    "anonymous": false,
+    "inputs": [
+      {"name": "poolId", "type": "bytes32", "indexed": true},
+      {"name": "caller", "type": "address", "indexed": true},
+      {"name": "timestamp", "type": "uint256", "indexed": false},
+      {"name": "blockNumber", "type": "uint256", "indexed": false}
+    ]
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "type": "function",
+    "name": "createOrder",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {"name": "poolId", "type": "bytes32"},
+      {"name": "tokenIn", "type": "address"},
+      {"name": "tokenOut", "type": "address"},
+      {"name": "totalAmount", "type": "uint256"},
+      {"name": "startTime", "type": "uint256"},
+      {"name": "endTime", "type": "uint256"},
+      {"name": "sliceInterval", "type": "uint256"}
+    ],
+    "outputs": [{"name": "orderId", "type": "bytes32"}]
+  },
+  {
+    "type": "function",
+    "name": "cancelOrder",
+    "stateMutability": "nonpayable",
+    "inputs": [{"name": "orderId", "type": "bytes32"}],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "computeDueAmount",
+    "stateMutability": "view",
+    "inputs": [
+      {"name": "orderId", "type": "bytes32"},
+      {"name": "timestamp", "type": "uint256"}
+    ],
+    "outputs": [{"name": "", "type": "uint256"}]
+  },
+  {
+    "type": "event",
+    "name": "OrderCreated",
+    "anonymous": false,
+    "inputs": [
+      {"name": "orderId", "type": "bytes32", "indexed": true},
+      {"name": "user", "type": "address", "indexed": true},
+      {"name": "poolId", "type": "bytes32", "indexed": true},
+      {"name": "tokenIn", "type": "address", "indexed": false},
+      {"name": "tokenOut", "type": "address", "indexed": false},
+      {"name": "totalAmount", "type": "uint256", "indexed": false},
+      {"name": "startTime", "type": "uint256", "indexed": false},
+      {"name": "endTime", "type": "uint256", "indexed": false},
+      {"name": "sliceInterval", "type": "uint256", "indexed": false}
+    ]
+  },
+  {
+    "type": "event",
+    "name": "SliceExecuted",
+    "anonymous": false,
+    "inputs": [
+      {"name": "orderId", "type": "bytes32", "indexed": true},
+      {"name": "sliceNonce", "type": "uint64", "indexed": true},
+      {"name": "sliceAmount", "type": "uint256", "indexed": false},
+      {"name": "executedAmount", "type": "uint256", "indexed": false},
+      {"name": "remainingAmount", "type": "uint256", "indexed": false},
+      {"name": "timestamp", "type": "uint256", "indexed": false}
+    ]
+  }
+]

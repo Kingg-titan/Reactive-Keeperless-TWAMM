@@ -1,0 +1,59 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Foundry
+        uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: stable
+
+      - name: Bootstrap dependencies
+        run: ./scripts/bootstrap.sh
+
+      - name: Verify Uniswap pin
+        run: ./scripts/check_uniswap_pin.sh
+
+      - name: Build contracts
+        working-directory: contracts
+        run: forge build
+
+      - name: Test contracts
+        working-directory: contracts
+        run: forge test -vv
+
+      - name: Coverage
+        working-directory: contracts
+        run: forge coverage --no-match-coverage "script/|test/|src/reactive/abstract|src/reactive/interfaces"
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+
+      - name: Install and build frontend
+        working-directory: frontend
+        run: |
+          pnpm install --frozen-lockfile=false
+          pnpm build
+
+      - name: Verify commits script
+        run: ./scripts/verify_commits.sh

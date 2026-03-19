@@ -1,0 +1,24 @@
+[profile.default]
+bytecode_hash = "none"
+evm_version = "cancun"
+ffi = true
+libs = ["lib"]
+out = "out"
+solc_version = "0.8.26"
+src = "src"
+optimizer = true
+optimizer_runs = 500
+via_ir = true
+no_match_coverage = "script/|test/|lib/|src/helpers/|src/libraries/|src/reactive/abstract|src/reactive/interfaces"
+
+[profile.ci]
+optimizer = true
+optimizer_runs = 1000
+
+[fmt]
+line_length = 110
+bracket_spacing = true
+multiline_func_header = "params_first"
+
+[lint]
+lint_on_build = false

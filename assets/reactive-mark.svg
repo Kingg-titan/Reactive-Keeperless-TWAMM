@@ -1,0 +1,13 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reactive integration mark">
+  <defs>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="#08111c"/>
+  <circle cx="64" cy="64" r="34" fill="none" stroke="url(#rg)" stroke-width="10"/>
+  <circle cx="64" cy="64" r="8" fill="#e2f7ff"/>
+  <path d="M24 64h20M84 64h20M64 24v20M64 84v20" stroke="#7dd3fc" stroke-width="6" stroke-linecap="round"/>
+  <text x="22" y="109" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#7dd3fc">reactive</text>
+</svg>
